@@ -1,0 +1,44 @@
+version: '3.8'
+
+services:
+  wordpress:
+    image: wordpress:latest
+    container_name: wp-soft
+    restart: always
+    ports:
+      - "8080:80"
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: root
+      WORDPRESS_DB_PASSWORD: root
+      WORDPRESS_DB_NAME: wpsoft
+    volumes:
+      - ./wordpress:/var/www/html
+    dns:
+      - 8.8.8.8
+      - 1.1.1.1
+
+  db:
+    image: mysql:5.7
+    container_name: wp-db
+    restart: always
+    environment:
+      MYSQL_DATABASE: wpsoft
+      MYSQL_ROOT_PASSWORD: root
+    volumes:
+      - ./data/mysql:/var/lib/mysql
+
+  middleware:  # 👈 Este debe ir al mismo nivel que wordpress y db
+    build: ./middleware
+    container_name: soft-middleware
+    restart: always
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./middleware:/app
+    depends_on:
+      - wordpress
+
+networks:
+  default:
+    name: wp-net

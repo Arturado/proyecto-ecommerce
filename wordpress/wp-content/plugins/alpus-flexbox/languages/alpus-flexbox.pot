@@ -1,0 +1,864 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Alpus Plugin Framework 1.0\n"
+"POT-Creation-Date: 2025-03-04 16:47+0900\n"
+"PO-Revision-Date: 2017-10-09 17:25+0800\n"
+"Last-Translator: alpus <alpus@example.com>\n"
+"Language-Team: \n"
+"Language: en_GB\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.0\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;esc_attr_e;"
+"esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;_nx_noop:3c,1,2;"
+"__ngettext_noop:1,2\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPath-1: assets\n"
+"X-Poedit-SearchPathExcluded-0: assets\n"
+
+#: inc/modules/hscroller/widget.php:23
+msgid "Alpus Horizontal Scroller"
+msgstr ""
+
+#: inc/modules/hscroller/widget.php:54 inc/modules/sticky/widget.php:50
+#, php-format
+msgid "Item #%s"
+msgstr ""
+
+#: inc/modules/hscroller/widget.php:69 inc/modules/sticky/widget.php:65
+#, php-format
+msgid "Item #%d"
+msgstr ""
+
+#: inc/modules/hscroller/widget.php:88 inc/modules/hscroller/widget.php:168
+#: inc/modules/image-accordion/widget.php:160
+#: inc/modules/interactive-banners/widget.php:124 inc/modules/sticky/widget.php:93
+msgid "Items"
+msgstr ""
+
+#: inc/modules/hscroller/widget.php:96
+msgid "Vertical alignment"
+msgstr ""
+
+#: inc/modules/hscroller/widget.php:101
+msgid "Top"
+msgstr ""
+
+#: inc/modules/hscroller/widget.php:105
+msgid "Middle"
+msgstr ""
+
+#: inc/modules/hscroller/widget.php:109
+msgid "Bottom"
+msgstr ""
+
+#: inc/modules/hscroller/widget.php:122
+msgid "Items Spacing"
+msgstr ""
+
+#: inc/modules/hscroller/widget.php:134
+msgid "Item Count"
+msgstr ""
+
+#: inc/modules/hscroller/widget.php:153
+msgid "Scroller Padding"
+msgstr ""
+
+#: inc/modules/hscroller/widget.php:175 inc/modules/image-accordion/widget.php:167
+#: inc/modules/interactive-banners/widget.php:131 inc/modules/sticky/widget.php:99
+msgid "Add Item"
+msgstr ""
+
+#: inc/modules/image-accordion/widget.php:24
+msgid "Alpus Image Accordion"
+msgstr ""
+
+#: inc/modules/image-accordion/widget.php:59
+#, php-format
+msgid "Accordion #%s"
+msgstr ""
+
+#: inc/modules/image-accordion/widget.php:80
+#, php-format
+msgid "Accordion #%d"
+msgstr ""
+
+#: inc/modules/image-accordion/widget.php:100
+msgid "Accordions"
+msgstr ""
+
+#: inc/modules/image-accordion/widget.php:108
+msgid "Active Behavior"
+msgstr ""
+
+#: inc/modules/image-accordion/widget.php:112
+msgid "On Hover"
+msgstr ""
+
+#: inc/modules/image-accordion/widget.php:113
+msgid "On Click"
+msgstr ""
+
+#: inc/modules/image-accordion/widget.php:122
+msgid "Deactive after Hover"
+msgstr ""
+
+#: inc/modules/image-accordion/widget.php:123
+msgid "Default active items will be deactive after Hover."
+msgstr ""
+
+#: inc/modules/image-accordion/widget.php:133
+#: inc/modules/interactive-banners/widget.php:103
+msgid "Direction"
+msgstr ""
+
+#: inc/modules/image-accordion/widget.php:137
+#: inc/modules/interactive-banners/widget.php:108
+msgid "Horizontal"
+msgstr ""
+
+#: inc/modules/image-accordion/widget.php:138
+#: inc/modules/interactive-banners/widget.php:112
+msgid "Vertical"
+msgstr ""
+
+#: inc/modules/image-accordion/widget.php:152
+msgid "Active as Default"
+msgstr ""
+
+#: inc/modules/image-accordion/widget.php:153
+msgid "This item will be active at first page load."
+msgstr ""
+
+#: inc/modules/image-accordion/widget.php:176
+msgid "General"
+msgstr ""
+
+#: inc/modules/image-accordion/widget.php:184 inc/modules/slider/widget.php:701
+#: inc/modules/switcher/widget.php:284
+msgid "Height"
+msgstr ""
+
+#: inc/modules/image-accordion/widget.php:211
+msgid "Hover Item Size"
+msgstr ""
+
+#: inc/modules/image-accordion/widget.php:229
+msgid "Overlay Color"
+msgstr ""
+
+#: inc/modules/image-accordion/widget.php:240
+msgid "Hover Overlay Color"
+msgstr ""
+
+#: inc/modules/interactive-banners/widget.php:23
+msgid "Alpus Interactive Banners"
+msgstr ""
+
+#: inc/modules/interactive-banners/widget.php:58
+#, php-format
+msgid "Banner #%s"
+msgstr ""
+
+#: inc/modules/interactive-banners/widget.php:75
+#, php-format
+msgid "Banner #%d"
+msgstr ""
+
+#: inc/modules/interactive-banners/widget.php:95
+msgid "Banners"
+msgstr ""
+
+#: inc/modules/slider/widget.php:24
+msgid "Alpus Nested Slider"
+msgstr ""
+
+#: inc/modules/slider/widget.php:59
+#, php-format
+msgid "Slide #%s"
+msgstr ""
+
+#: inc/modules/slider/widget.php:74
+#, php-format
+msgid "Slide #%d"
+msgstr ""
+
+#: inc/modules/slider/widget.php:102
+msgid "Slider"
+msgstr ""
+
+#: inc/modules/slider/widget.php:126
+msgid "Slide Items"
+msgstr ""
+
+#: inc/modules/slider/widget.php:133
+msgid "Add Slide"
+msgstr ""
+
+#: inc/modules/slider/widget.php:142
+msgid "Slider Options"
+msgstr ""
+
+#: inc/modules/slider/widget.php:150
+msgid "Slides to Show"
+msgstr ""
+
+#: inc/modules/slider/widget.php:168
+msgid "Slides to Scroll"
+msgstr ""
+
+#: inc/modules/slider/widget.php:169
+msgid "Set how many slides are scrolled per swipe."
+msgstr ""
+
+#: inc/modules/slider/widget.php:184 inc/modules/switcher/widget.php:165
+msgid "Space Between"
+msgstr ""
+
+#: inc/modules/slider/widget.php:206
+msgid "Navigation"
+msgstr ""
+
+#: inc/modules/slider/widget.php:210
+msgid "Arrows and Dots"
+msgstr ""
+
+#: inc/modules/slider/widget.php:211 inc/modules/slider/widget.php:407
+msgid "Arrows"
+msgstr ""
+
+#: inc/modules/slider/widget.php:212 inc/modules/slider/widget.php:918
+msgid "Dots"
+msgstr ""
+
+#: inc/modules/slider/widget.php:213
+msgid "None"
+msgstr ""
+
+#: inc/modules/slider/widget.php:222
+msgid "Autoplay"
+msgstr ""
+
+#: inc/modules/slider/widget.php:231
+msgid "Pause on Hover"
+msgstr ""
+
+#: inc/modules/slider/widget.php:244
+msgid "Pause on Interaction"
+msgstr ""
+
+#: inc/modules/slider/widget.php:257
+msgid "Autoplay Speed"
+msgstr ""
+
+#: inc/modules/slider/widget.php:275
+msgid "Infinite Loop"
+msgstr ""
+
+#: inc/modules/slider/widget.php:284
+msgid "Center Mode"
+msgstr ""
+
+#: inc/modules/slider/widget.php:297
+msgid "Auto Height"
+msgstr ""
+
+#: inc/modules/slider/widget.php:298
+msgid "Makes each slides have their own height. Slides could have different height."
+msgstr ""
+
+#: inc/modules/slider/widget.php:306
+msgid "Disable Mouse Drag"
+msgstr ""
+
+#: inc/modules/slider/widget.php:315
+msgid "Prevent Box Shadow Clip"
+msgstr ""
+
+#: inc/modules/slider/widget.php:316
+msgid "It should be enabled in slider, if use box shadow."
+msgstr ""
+
+#: inc/modules/slider/widget.php:326 inc/modules/slider/widget.php:350
+msgid "Transition"
+msgstr ""
+
+#: inc/modules/slider/widget.php:330 inc/modules/slider/widget.php:354
+msgid "Slide"
+msgstr ""
+
+#: inc/modules/slider/widget.php:331 inc/modules/slider/widget.php:355
+msgid "Fade (Slides To Show = 1)"
+msgstr ""
+
+#: inc/modules/slider/widget.php:332 inc/modules/slider/widget.php:356
+msgid "Cube (Slides To Show = 1)"
+msgstr ""
+
+#: inc/modules/slider/widget.php:333 inc/modules/slider/widget.php:357
+msgid "Coverflow (Slides To Show > 2)"
+msgstr ""
+
+#: inc/modules/slider/widget.php:334
+msgid "Coverflow 2 (Slides To Show > 2)"
+msgstr ""
+
+#: inc/modules/slider/widget.php:335
+msgid "Flip (Slides To Show = 1)"
+msgstr ""
+
+#: inc/modules/slider/widget.php:336
+msgid "Cards (Slides To Show = 1)"
+msgstr ""
+
+#: inc/modules/slider/widget.php:337
+msgid "Creative (Slides To Show = 1)"
+msgstr ""
+
+#: inc/modules/slider/widget.php:338
+msgid "Creative 2 (Slides To Show = 1)"
+msgstr ""
+
+#: inc/modules/slider/widget.php:339
+msgid "Creative 3 (Slides To Show = 1)"
+msgstr ""
+
+#: inc/modules/slider/widget.php:340
+msgid "Creative 4 (Slides To Show = 1)"
+msgstr ""
+
+#: inc/modules/slider/widget.php:368
+msgid "'Slides To Show' option should be 1."
+msgstr ""
+
+#: inc/modules/slider/widget.php:378 inc/modules/slider/widget.php:844
+#: inc/modules/slider/widget.php:1118
+msgid "Transition Speed"
+msgstr ""
+
+#: inc/modules/slider/widget.php:392
+msgid "Parallax Effect"
+msgstr ""
+
+#: inc/modules/slider/widget.php:418
+msgid "Prev Icon"
+msgstr ""
+
+#: inc/modules/slider/widget.php:431
+msgid "Next Icon"
+msgstr ""
+
+#: inc/modules/slider/widget.php:445 inc/modules/slider/widget.php:462
+#: inc/modules/slider/widget.php:946
+msgid "Position"
+msgstr ""
+
+#: inc/modules/slider/widget.php:449 inc/modules/slider/widget.php:466
+#: inc/modules/slider/widget.php:951
+msgid "Inside"
+msgstr ""
+
+#: inc/modules/slider/widget.php:450 inc/modules/slider/widget.php:950
+msgid "Outside"
+msgstr ""
+
+#: inc/modules/slider/widget.php:451 inc/modules/slider/widget.php:467
+#: inc/modules/slider/widget.php:952
+msgid "Custom"
+msgstr ""
+
+#: inc/modules/slider/widget.php:479 inc/modules/slider/widget.php:963
+msgid "Vertical Position"
+msgstr ""
+
+#: inc/modules/slider/widget.php:541
+msgid "Prev Icon Horizontal Position"
+msgstr ""
+
+#: inc/modules/slider/widget.php:603
+msgid "Next Icon Horizontal Position"
+msgstr ""
+
+#: inc/modules/slider/widget.php:666 inc/modules/slider/widget.php:1019
+msgid "Size"
+msgstr ""
+
+#: inc/modules/slider/widget.php:684 inc/modules/switcher/widget.php:265
+msgid "Width"
+msgstr ""
+
+#: inc/modules/slider/widget.php:719
+msgid "Border Width"
+msgstr ""
+
+#: inc/modules/slider/widget.php:740
+msgid "Border Radius"
+msgstr ""
+
+#: inc/modules/slider/widget.php:759 inc/modules/slider/widget.php:1060
+#: inc/modules/switcher/widget.php:213
+msgid "Normal"
+msgstr ""
+
+#: inc/modules/slider/widget.php:765 inc/modules/slider/widget.php:1082
+#: inc/modules/switcher/widget.php:220
+msgid "Color"
+msgstr ""
+
+#: inc/modules/slider/widget.php:777 inc/modules/slider/widget.php:1067
+#: inc/modules/switcher/widget.php:303
+msgid "Background Color"
+msgstr ""
+
+#: inc/modules/slider/widget.php:788
+msgid "Border Color"
+msgstr ""
+
+#: inc/modules/slider/widget.php:803 inc/modules/slider/widget.php:1098
+msgid "Hover"
+msgstr ""
+
+#: inc/modules/slider/widget.php:809
+msgid "Hover Color"
+msgstr ""
+
+#: inc/modules/slider/widget.php:820 inc/modules/slider/widget.php:1108
+msgid "Hover Background Color"
+msgstr ""
+
+#: inc/modules/slider/widget.php:831
+msgid "Hover Border Color"
+msgstr ""
+
+#: inc/modules/slider/widget.php:857
+msgid "Disabled"
+msgstr ""
+
+#: inc/modules/slider/widget.php:863
+msgid "Disabled Color"
+msgstr ""
+
+#: inc/modules/slider/widget.php:874
+msgid "Disabled Background Color"
+msgstr ""
+
+#: inc/modules/slider/widget.php:885
+msgid "Disabled Border Color"
+msgstr ""
+
+#: inc/modules/slider/widget.php:903 inc/modules/slider/widget.php:914
+msgid "Pagination"
+msgstr ""
+
+#: inc/modules/slider/widget.php:919
+msgid "Dynamic Bullets"
+msgstr ""
+
+#: inc/modules/slider/widget.php:920
+msgid "Fraction"
+msgstr ""
+
+#: inc/modules/slider/widget.php:921
+msgid "Progress"
+msgstr ""
+
+#: inc/modules/slider/widget.php:933
+msgid "Width Auto"
+msgstr ""
+
+#: inc/modules/slider/widget.php:989
+msgid "Horizontal Position"
+msgstr ""
+
+#: inc/modules/slider/widget.php:1039
+msgid "Dots Spacing"
+msgstr ""
+
+#: inc/modules/slider/widget.php:1132 inc/modules/switcher/widget.php:233
+msgid "Active"
+msgstr ""
+
+#: inc/modules/slider/widget.php:1139
+msgid "Active Background Color"
+msgstr ""
+
+#: inc/modules/slider/widget.php:1153 inc/modules/switcher/widget.php:240
+msgid "Active Color"
+msgstr ""
+
+#: inc/modules/slider/widget.php:1246 inc/modules/slider/widget.php:1357
+msgid "Previous"
+msgstr ""
+
+#: inc/modules/slider/widget.php:1250 inc/modules/slider/widget.php:1361
+msgid "Next"
+msgstr ""
+
+#: inc/modules/sticky/widget.php:23
+msgid "Alpus Nested Sticky"
+msgstr ""
+
+#: inc/modules/sticky/widget.php:84
+msgid "Sticky Content"
+msgstr ""
+
+#: inc/modules/sticky/widget.php:107
+msgid "Container Selector"
+msgstr ""
+
+#: inc/modules/sticky/widget.php:108
+msgid ""
+"Closest parent element which contains sticky and background elements. e.g: .my-class"
+msgstr ""
+
+#: inc/modules/sticky/widget.php:115
+msgid "Min Width (unit: px)"
+msgstr ""
+
+#: inc/modules/sticky/widget.php:126
+msgid "Top (unit: px)"
+msgstr ""
+
+#: inc/modules/sticky/widget.php:127
+msgid "Top position when active"
+msgstr ""
+
+#: inc/modules/sticky/widget.php:138
+msgid "Bottom (unit: px)"
+msgstr ""
+
+#: inc/modules/sticky/widget.php:139
+msgid "Bottom position when active"
+msgstr ""
+
+#: inc/modules/sticky/widget.php:150
+msgid "Active Class"
+msgstr ""
+
+#: inc/modules/sticky/widget.php:157
+msgid "Auto Fit"
+msgstr ""
+
+#: inc/modules/switcher/widget.php:22
+msgid "Alpus Switcher"
+msgstr ""
+
+#: inc/modules/switcher/widget.php:57
+#, php-format
+msgid "Switch #%s"
+msgstr ""
+
+#: inc/modules/switcher/widget.php:72
+#, php-format
+msgid "Switch #%d"
+msgstr ""
+
+#: inc/modules/switcher/widget.php:91 inc/modules/switcher/widget.php:109
+msgid "Switches"
+msgstr ""
+
+#: inc/modules/switcher/widget.php:102
+msgid "Title"
+msgstr ""
+
+#: inc/modules/switcher/widget.php:122
+msgid "Switcher Align"
+msgstr ""
+
+#: inc/modules/switcher/widget.php:126
+msgid "Left"
+msgstr ""
+
+#: inc/modules/switcher/widget.php:130
+msgid "Center"
+msgstr ""
+
+#: inc/modules/switcher/widget.php:134
+msgid "Right"
+msgstr ""
+
+#: inc/modules/switcher/widget.php:149
+msgid "Switcher Text"
+msgstr ""
+
+#: inc/modules/switcher/widget.php:188
+msgid "Bottom Spacing"
+msgstr ""
+
+#: inc/modules/switcher/widget.php:257
+msgid "Switcher Control"
+msgstr ""
+
+#: inc/modules/switcher/widget.php:314
+msgid "Circle Color"
+msgstr ""
+
+#: inc/modules/switcher/widget.php:339
+msgid "Switch "
+msgstr ""
+
+#: init.php:50 plugin-framework/class-plugin-framework.php:68
+msgid "Elementor FlexBox - Nested Carousel"
+msgstr ""
+
+#: init.php:51 plugin-framework/class-plugin-framework.php:69
+msgid ""
+"Alpus Elementor Flexbox Addon is a powerful plugin with nested carousel and flexbox "
+"layouts for enhanced website building."
+msgstr ""
+
+#: plugin-framework/admin/options/class-plugin-options.php:601
+msgid "Upload"
+msgstr ""
+
+#: plugin-framework/admin/options/class-plugin-options.php:606
+msgid "Reset"
+msgstr ""
+
+#: plugin-framework/admin/views/dashboard.php:49
+#: plugin-framework/admin/views/dashboard.php:72
+msgid "Update"
+msgstr ""
+
+#: plugin-framework/admin/views/dashboard.php:61
+#: plugin-framework/admin/views/dashboard.php:65
+msgid "Purchase"
+msgstr ""
+
+#: plugin-framework/admin/views/dashboard.php:61
+msgid "Install"
+msgstr ""
+
+#: plugin-framework/admin/views/dashboard.php:65
+msgid "Download"
+msgstr ""
+
+#: plugin-framework/admin/views/dashboard.php:82
+#: plugin-framework/class-plugin-framework.php:170
+#: plugin-framework/class-plugin-framework.php:173
+msgid "Documentation"
+msgstr ""
+
+#: plugin-framework/admin/views/header.php:29
+msgid "Version "
+msgstr ""
+
+#: plugin-framework/admin/views/header.php:37
+msgid "Boosts Conversions and Sales"
+msgstr ""
+
+#: plugin-framework/admin/views/header.php:38
+msgid "Plugin to"
+msgstr ""
+
+#: plugin-framework/admin/views/header.php:39
+msgid "Boost Sales"
+msgstr ""
+
+#: plugin-framework/admin/views/header.php:42
+#, php-format
+msgid "We are the world's %s."
+msgstr ""
+
+#: plugin-framework/admin/views/header.php:42
+msgid "Alpus"
+msgstr ""
+
+#: plugin-framework/admin/views/header.php:44
+msgid ""
+"Thanks for using our Alpus plugin framework. We provide lots of professional plugins "
+"with full compatibility with famous themes and advanced features. Activating plugins "
+"will boost your site's sales and popularity."
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:59
+msgid "AI Product Review Summary"
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:60
+msgid ""
+"Summarize bunch of product reviews in few sentences, so that customers can easily "
+"evaluate the products pros and corns."
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:75
+msgid "Product Variations Swatch"
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:76
+msgid ""
+"The Alpus Product Variations Swatch plugin allows showing your product variations in "
+"a better way as customers can sort out colors, labels and images instead of dropdown."
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:84
+msgid "Product Attribute Guide"
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:85
+msgid ""
+"The Alpus Product Attribute Guide allows you to describe your product attributes in "
+"detail. Product attribute guide block appears in the product description tab of "
+"product single page."
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:93
+msgid "Product Brand"
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:94
+msgid ""
+"The Alpus Product Brand plugin allows you to add taxonomy \"Brands\" on your products "
+"easily. It will enhances product details and boost product sales with famous brands."
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:102
+msgid "Cookie Consent"
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:103
+msgid ""
+"The Alpus Cookie Consent plugin allows you to use cookies to track visitors in some "
+"capacity for analytics or remembering users with comments and popup box for consent."
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:111
+msgid "Product Compare"
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:112
+msgid ""
+"The Alpus Product Compare plugin allow you to compare products in a simple and "
+"efficient way with detailed  comparison tables and analyze their main features."
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:120
+msgid "Product 360 Degree"
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:121
+msgid ""
+"The Alpus Product 360 Degree plugin allows you to see every corner of your products "
+"with a full 360° view. It provides customers with as much real shopping experience as "
+"possible."
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:129
+msgid "Product Video Popup"
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:130
+msgid ""
+"The Alpus Product Video Popup plugin allows you to provide a complete overview of the "
+"product by adding video showing figures from different angles or different ways of "
+"usage."
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:138
+msgid "Post Like"
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:139
+msgid ""
+"The Alpus Post Like plugin allows you add or remove posts to the favourite list. You "
+"can survey the top rated posts from customers and use that info for your marketing."
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:147
+msgid "Custom Fonts"
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:148
+msgid ""
+"The Alpus Custom Fonts plugin enables you to use custom fonts for your website. If "
+"you cannot find your favourite fonts from google, you can upload your font and just "
+"use it."
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:171
+msgid ""
+"Get yourself used to with the easy to read documentation we have till now. We're "
+"always working to make it easier for you."
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:177
+#: plugin-framework/class-plugin-framework.php:180
+msgid "Request a Feature"
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:178
+msgid ""
+"Missing something? Share your idea with us, drop us an email about your details. We "
+"will be in touch with you and develop it."
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:184
+#: plugin-framework/class-plugin-framework.php:187
+msgid "Need Help?"
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:185
+msgid ""
+"We are always here to listen your beautiful voice. A dedicated support team is on "
+"your way to the rescue, the moment you need us."
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:238
+msgid "Show Your Love"
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:239
+msgid ""
+"Support us by giving a 5 Star rating on our WordPress plugin Repository. It will "
+"inspire us to do better work for you."
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:241
+msgid "Leave a Review"
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:391
+msgid "Failed"
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:408
+msgid "Alpus Addons"
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:525
+#: plugin-framework/class-plugin-framework.php:612
+msgid "Save Options"
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:526
+#: plugin-framework/class-plugin-framework.php:613
+msgid "Reset Defaults"
+msgstr ""
+
+#: plugin-framework/class-plugin-framework.php:526
+#: plugin-framework/class-plugin-framework.php:613
+msgid ""
+"If you continue with this action, you will reset all options in this page.\\nAre you "
+"sure?"
+msgstr ""
+
+#: plugin-framework/install/class-plugin-install.php:114
+msgid "Activating"
+msgstr ""
+
+#: plugin-framework/install/class-plugin-install.php:129
+msgid "Updating"
+msgstr ""
+
+#: plugin-framework/install/class-plugin-install.php:144
+msgid "Installing"
+msgstr ""
+
+#: plugin-framework/install/class-plugin-install.php:158
+msgid "Success"
+msgstr ""
